@@ -1,0 +1,419 @@
+/* Global Styles */
+:root {
+    --color-sand: #E6DCC3;
+    --color-gold: #C5A059;
+    --color-dark: #1A1A1A;
+    --color-stone: #8C8C8C;
+    --font-main: 'Cairo', sans-serif;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: #f9f9f9;
+    color: var(--color-dark);
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 700;
+}
+
+.text-gold {
+    color: var(--color-gold) !important;
+}
+
+.bg-sand {
+    background-color: var(--color-sand);
+}
+
+.bg-black {
+    background-color: #000;
+}
+
+.bg-gradient-dark {
+    background: linear-gradient(180deg, #1a1a1a 0%, #000000 100%);
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+/* Navbar */
+.glass-nav {
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(5px);
+    transition: all 0.3s ease;
+}
+
+.navbar-scrolled {
+    background: rgba(0, 0, 0, 0.8) !important;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: var(--color-gold) !important;
+}
+
+.nav-link {
+    color: #fff !important;
+    font-weight: 600;
+    margin-left: 15px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--color-gold) !important;
+}
+
+@media (max-width: 991px) {
+    .navbar-collapse {
+        background: rgba(0, 0, 0, 0.95);
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 10px;
+        text-align: center;
+    }
+}
+
+.nav-link {
+    margin: 10px 0;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    /* Parallax */
+    z-index: 1;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.btn-gold {
+    background-color: var(--color-gold);
+    color: #fff;
+    border: none;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.btn-gold:hover {
+    background-color: #b08d4b;
+    transform: translateY(-3px);
+    color: #fff;
+}
+
+/* Images & Cards */
+.image-wrapper img {
+    transition: transform 0.5s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+.shadow-gold {
+    box-shadow: 0 10px 30px rgba(197, 160, 89, 0.3);
+}
+
+.shadow-gold-glow {
+    box-shadow: 0 0 20px rgba(197, 160, 89, 0.2);
+}
+
+/* Glassmorphism */
+.glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+}
+
+.bg-dark-transparent {
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+}
+
+/* Parallax Sections */
+.parallax-section {
+    min-height: 600px;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.overlay-dark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+/* Gallery */
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.gallery-item img {
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+    padding: 20px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(197, 160, 89, 0.7);
+    }
+
+    70% {
+        box-shadow: 0 0 0 10px rgba(197, 160, 89, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(197, 160, 89, 0);
+    }
+}
+
+.display-1 {
+    font-size: 3rem;
+}
+
+.section-title {
+    font-size: 2rem;
+}
+
+@media (max-width: 768px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .display-1 {
+        font-size: 2.2rem;
+    }
+
+    .lead {
+        font-size: 1rem;
+    }
+
+    .hero-bg,
+    .parallax-section {
+        background-attachment: scroll;
+        background-position: center;
+    }
+
+    .section-padding {
+        padding: 50px 0;
+    }
+
+    .glass-card {
+        padding: 1.5rem !important;
+    }
+
+    /* Fix Ramses Caption */
+    .ramses-container .caption-box {
+        max-width: 100% !important;
+        margin-top: 0 !important;
+        /* Remove negative margin on mobile to prevent overlap */
+        background: rgba(255, 255, 255, 0.15);
+        /* Slightly more visible on mobile */
+        border-radius: 0 0 10px 10px;
+    }
+
+    .ramses-container img {
+        border-radius: 10px 10px 0 0 !important;
+    }
+
+    /* Fix Stacking Order */
+    .row.flex-row-reverse {
+        flex-direction: column-reverse !important;
+        /* Ensure consistent stacking */
+    }
+
+    /* Make gallery overlay visible on mobile so treasure icon is tappable */
+    .gallery-overlay {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 576px) {
+    .display-1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-section .content {
+        padding: 0 20px;
+    }
+
+    .btn-lg {
+        padding: 12px 25px;
+        font-size: 0.9rem;
+        width: 100%;
+        /* Full width button on mobile */
+        margin-bottom: 10px;
+    }
+
+    .d-flex.gap-3 {
+        gap: 0.5rem !important;
+    }
+}
+
+/* Treasure Hunt Game Styles */
+.treasure-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(197, 160, 89, 0.2);
+    border: 2px solid var(--color-gold);
+    color: var(--color-gold);
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    animation: pulse 2s infinite;
+    z-index: 10;
+    padding: 0;
+}
+
+.treasure-icon:hover {
+    background: var(--color-gold);
+    color: #000;
+    transform: scale(1.1);
+}
+
+.treasure-icon.found {
+    background: var(--color-gold);
+    color: #000;
+    animation: none;
+    cursor: default;
+    opacity: 0.8;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(197, 160, 89, 0.7);
+    }
+
+    70% {
+        box-shadow: 0 0 0 10px rgba(197, 160, 89, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(197, 160, 89, 0);
+    }
+}
+
+.treasure-progress .badge {
+    font-size: 0.9rem;
+    padding: 0.5em 0.8em;
+}
+
+.bg-gold {
+    background-color: var(--color-gold);
+}
+
+.treasure-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1050;
+    min-width: 300px;
+    border: 1px solid var(--color-gold);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -40%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+.border-gold {
+    border: 1px solid var(--color-gold);
+}
+
+#winModal .modal-content {
+    background: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+/* Pulse animation for treasure counter badge */
+.pulse-animation {
+    animation: pulseCounter 0.5s ease;
+}
+
+@keyframes pulseCounter {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
